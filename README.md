@@ -48,3 +48,4 @@ flutter test                         # all tests
 flutter test test/my_test.dart       # one file
 flutter analyze
 ```
+ x = df[['studyHours', 'attendance' , 'previousMarks']]
